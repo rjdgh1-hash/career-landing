@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0E1525" />
+  <meta name="description" content="면접까지 가는 가장 빠른 길. 4년제 졸업예정자와 1~3년차 이직 준비자를 위한 1:1 맞춤 취업·진로 컨설팅." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="임은정" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="임은정 - 취업·진로 컨설팅" />
+  <meta property="og:description" content="4년제 졸업예정자와 1~3년차 이직 준비자를 위한 1:1 맞춤 컨설팅." />
+  <meta property="og:image" content="/og-image.png" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <title>임은정 - 취업·진로 컨설팅</title>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FF8C42'/%3E%3Ctext x='16' y='22' font-size='18' font-weight='800' text-anchor='middle' fill='%230E1525' font-family='-apple-system,BlinkMacSystemFont,sans-serif'%3E임%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="홈으로 이동">
+        <span class="brand-name">임은정</span>
+        <span class="brand-role">취업·진로 컨설팅</span>
+      </a>
+
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <ul>
+          <li><a href="#about">소개</a></li>
+          <li><a href="#programs">프로그램</a></li>
+          <li><a href="#testimonials">후기</a></li>
+          <li><a href="#apply">신청</a></li>
+        </ul>
+      </nav>
+
+      <a href="#apply" class="btn btn-primary header-cta">상담 신청</a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="메뉴 열기"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="hero" class="section hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">취업·진로 컨설팅</p>
+          <h1 id="hero-title" class="hero-title">
+            면접까지 가는<br />
+            가장 <span class="accent">빠른 길</span>
+          </h1>
+          <p class="hero-sub">취업·이직 준비자를 위한 1:1 컨설팅</p>
+          <div class="hero-cta-group">
+            <a href="#apply" class="btn btn-primary">무료 진단 신청하기</a>
+            <a href="#programs" class="btn btn-ghost">프로그램 보기</a>
+          </div>
+          <p class="hero-stats">
+            누적 컨설팅 <strong>1,200+</strong>
+            <span class="dot" aria-hidden="true">·</span>
+            합격률 <strong>78%</strong>
+          </p>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <svg viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="heroDots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+                <circle cx="14" cy="14" r="1.2" fill="#243248" />
+              </pattern>
+              <linearGradient id="heroPath" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0%" stop-color="#3A4A66" />
+                <stop offset="100%" stop-color="#FF8C42" />
+              </linearGradient>
+              <radialGradient id="heroGlow" cx="78%" cy="22%" r="35%">
+                <stop offset="0%" stop-color="#FF8C42" stop-opacity="0.35" />
+                <stop offset="100%" stop-color="#FF8C42" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <rect width="480" height="480" fill="url(#heroDots)" opacity="0.55" />
+            <rect width="480" height="480" fill="url(#heroGlow)" />
+
+            <path
+              d="M 60 400 Q 170 380 200 290 T 380 110"
+              fill="none"
+              stroke="url(#heroPath)"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-dasharray="2 9"
+            />
+
+            <g class="hero-node">
+              <circle cx="60" cy="400" r="16" fill="#142036" stroke="#2C3D5A" stroke-width="2" />
+              <text x="60" y="406" text-anchor="middle" font-size="14" fill="#7A86A0" font-weight="700" font-family="Pretendard, sans-serif">1</text>
+            </g>
+            <g class="hero-node">
+              <circle cx="180" cy="330" r="16" fill="#142036" stroke="#2C3D5A" stroke-width="2" />
+              <text x="180" y="336" text-anchor="middle" font-size="14" fill="#A9B4C7" font-weight="700" font-family="Pretendard, sans-serif">2</text>
+            </g>
+            <g class="hero-node">
+              <circle cx="270" cy="225" r="16" fill="#142036" stroke="#2C3D5A" stroke-width="2" />
+              <text x="270" y="231" text-anchor="middle" font-size="14" fill="#E7ECF3" font-weight="700" font-family="Pretendard, sans-serif">3</text>
+            </g>
+
+            <g class="hero-target">
+              <circle cx="380" cy="110" r="34" fill="#FF8C42" />
+              <circle cx="380" cy="110" r="44" fill="none" stroke="#FF8C42" stroke-opacity="0.25" stroke-width="2" />
+              <path d="M 366 110 L 376 120 L 396 98" stroke="#0E1525" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+            </g>
+
+            <text x="380" y="62" text-anchor="middle" font-size="13" fill="#FF8C42" font-weight="800" letter-spacing="0.15em" font-family="Pretendard, sans-serif">합격</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title" class="section-title">함께 일하는 사람</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-photo">
+            <div class="profile-circle" role="img" aria-label="컨설턴트 프로필 이미지 (추후 교체)">
+              <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="12" cy="8.5" r="4" />
+                <path d="M3.5 21c0-4.4 3.8-7.5 8.5-7.5s8.5 3.1 8.5 7.5" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="about-bio">
+            <p>
+              국내 <strong>IT·플랫폼 대기업 채용팀</strong>에서 <strong>9년간 시니어 매니저</strong>로 일하며,
+              개발·기획·마케팅·디자인까지 다양한 직무의 신입공채와 경력 채용을 직접 운영했습니다.
+              면접관으로 진행한 인터뷰는 누적 <strong>1,000건+</strong>.
+            </p>
+            <p>
+              채용 프로세스를 안에서 굴려본 사람만 보이는 <strong>‘합격하는 답변’의 패턴</strong>이 있습니다.
+              독립 <strong>3년차</strong>인 지금은 그 현장 경험을 바탕으로 4년제 졸업예정자와
+              1~3년차 이직 준비자에게 가장 빠른 합격 경로를 1:1로 코칭하고 있어요.
+            </p>
+            <p class="bio-emph">
+              면접관의 시선에서 직접 피드백받는 한 번의 컨설팅이, 막연한 준비 100시간보다 강합니다.
+            </p>
+          </div>
+        </div>
+
+        <ul class="about-stats" aria-label="주요 성과 지표">
+          <li>
+            <div class="stat-num">1,200<span class="stat-unit">+</span></div>
+            <div class="stat-label">누적 컨설팅 건수</div>
+          </li>
+          <li>
+            <div class="stat-num">78<span class="stat-unit">%</span></div>
+            <div class="stat-label">평균 면접 합격률</div>
+          </li>
+          <li>
+            <div class="stat-num">4.9<span class="stat-unit"> / 5.0</span></div>
+            <div class="stat-label">평균 컨설팅 만족도</div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section id="programs" class="section programs" aria-labelledby="programs-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Programs</p>
+          <h2 id="programs-title" class="section-title">당신에게 맞는 프로그램</h2>
+        </header>
+
+        <div class="program-grid">
+          <!-- Card 1 -->
+          <article class="program-card">
+            <h3 class="program-name">자소서 첨삭 패키지</h3>
+            <p class="program-target">지원서 마감이 가까운 분께</p>
+            <div class="program-price">
+              <span class="price">99,000<span class="won">원</span></span>
+              <span class="price-meta">3회 패키지</span>
+            </div>
+            <ul class="program-features">
+              <li>자소서 3편 첨삭</li>
+              <li>직무별 키워드 가이드</li>
+              <li>1회 30분 통화 피드백</li>
+            </ul>
+            <a href="#apply" class="btn btn-ghost program-cta">신청 문의</a>
+          </article>
+
+          <!-- Card 2 (featured) -->
+          <article class="program-card is-featured" aria-label="면접 마스터 — 가장 인기 프로그램">
+            <span class="program-badge">가장 인기</span>
+            <h3 class="program-name">면접 마스터</h3>
+            <p class="program-target">실제 면접까지 준비하시는 분께</p>
+            <div class="program-price">
+              <span class="price">590,000<span class="won">원</span></span>
+              <span class="price-meta">8주 · 8회</span>
+            </div>
+            <ul class="program-features">
+              <li>매주 90분 모의면접</li>
+              <li>영상 리뷰</li>
+              <li>산업별 질문 100선</li>
+              <li>무제한 채팅 코칭</li>
+            </ul>
+            <a href="#apply" class="btn btn-primary program-cta">신청 문의</a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="program-card">
+            <h3 class="program-name">이직 전략 1:1</h3>
+            <p class="program-target">현직 1~3년차 이직 준비자</p>
+            <div class="program-price">
+              <span class="price">360,000<span class="won">원</span></span>
+              <span class="price-meta">4회 패키지</span>
+            </div>
+            <ul class="program-features">
+              <li>커리어 진단</li>
+              <li>포지셔닝 설계</li>
+              <li>헤드헌터 활용법</li>
+            </ul>
+            <a href="#apply" class="btn btn-ghost program-cta">신청 문의</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Testimonials</p>
+          <h2 id="testimonials-title" class="section-title">이런 변화가 있었어요</h2>
+        </header>
+
+        <div class="testimonial-track" role="list">
+          <article class="testimonial-card" role="listitem">
+            <div class="stars" aria-label="별점 5점 만점에 5점">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              3번째 면접에서 떨어지고 왔는데, 6주 만에 ○○전자 합격.
+              답변 구조 잡는 법을 처음 배웠습니다.
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="avatar" aria-hidden="true">이</div>
+              <div class="author-meta">
+                <div class="author-name">이○○</div>
+                <div class="author-context">○○전자 합격 · 2025.10</div>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card" role="listitem">
+            <div class="stars" aria-label="별점 5점 만점에 5점">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              혼자 쓰던 자소서가 부끄러워졌어요.
+              문장 하나하나 같이 다듬어 ○○공사 최종 합격.
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="avatar" aria-hidden="true">박</div>
+              <div class="author-meta">
+                <div class="author-name">박○○</div>
+                <div class="author-context">○○공사 최종 합격 · 2025.08</div>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card" role="listitem">
+            <div class="stars" aria-label="별점 5점 만점에 5점">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              이직 5번 실패하고 왔는데, 포지셔닝부터 바꾸면서
+              헤드헌터 콜이 늘었습니다.
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="avatar" aria-hidden="true">정</div>
+              <div class="author-meta">
+                <div class="author-name">정○○</div>
+                <div class="author-context">이직 컨설팅 진행 · 2025.07</div>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPLY -->
+    <section id="apply" class="section apply" aria-labelledby="apply-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Apply</p>
+          <h2 id="apply-title" class="section-title">무료 진단 신청</h2>
+          <p class="section-sub">10분 전화 상담으로 나에게 맞는 프로그램을 추천합니다</p>
+        </header>
+
+        <form class="apply-form" id="applyForm" aria-describedby="applyFormFoot">
+          <div class="form-row">
+            <label for="apply-name" class="form-label">
+              이름 <span class="req" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="text"
+              id="apply-name"
+              name="name"
+              class="form-input"
+              autocomplete="name"
+              required
+              aria-required="true"
+              placeholder="홍길동"
+            />
+          </div>
+
+          <div class="form-row">
+            <label for="apply-phone" class="form-label">
+              연락처 <span class="req" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="tel"
+              id="apply-phone"
+              name="phone"
+              class="form-input"
+              autocomplete="tel"
+              inputmode="numeric"
+              maxlength="13"
+              pattern="^\d{2,3}-\d{3,4}-\d{4}$"
+              required
+              aria-required="true"
+              placeholder="010-1234-5678"
+            />
+          </div>
+
+          <div class="form-row">
+            <label for="apply-program" class="form-label">
+              관심 프로그램 <span class="req" aria-hidden="true">*</span>
+            </label>
+            <div class="form-select-wrap">
+              <select
+                id="apply-program"
+                name="program"
+                class="form-input form-select"
+                required
+                aria-required="true"
+              >
+                <option value="" disabled selected>프로그램을 선택해주세요</option>
+                <option value="essay">자소서 첨삭 패키지</option>
+                <option value="interview">면접 마스터</option>
+                <option value="career">이직 전략 1:1</option>
+                <option value="unsure">잘 모르겠음 / 추천받고 싶어요</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="apply-memo" class="form-label">
+              짧은 메모 <span class="optional">(선택)</span>
+            </label>
+            <textarea
+              id="apply-memo"
+              name="memo"
+              class="form-input form-textarea"
+              rows="3"
+              placeholder="준비 중인 산업·직무, 가장 막막한 부분을 적어주시면 더 정확한 안내를 드릴 수 있어요."
+            ></textarea>
+          </div>
+
+          <div class="form-row form-check-row">
+            <label class="form-check">
+              <input type="checkbox" name="privacy" required aria-required="true" />
+              <span class="form-check-box" aria-hidden="true"></span>
+              <span class="form-check-text">
+                <span class="req-tag">[필수]</span> 개인정보 수집·이용에 동의합니다
+              </span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block apply-submit">
+            무료 진단 신청하기
+          </button>
+
+          <p class="form-foot" id="applyFormFoot">
+            제출 후 24시간 안에 컨설턴트가 직접 연락드립니다.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-col footer-col-brand">
+          <p class="footer-brand">임은정</p>
+          <p class="footer-slogan">면접까지 가는 가장 빠른 길</p>
+          <ul class="footer-contact">
+            <li>
+              <a href="mailto:contact@eunjung-consulting.kr">contact@eunjung-consulting.kr</a>
+            </li>
+            <li>
+              <a href="#" target="_blank" rel="noopener noreferrer">카카오톡 채널 →</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-col-title">운영시간</p>
+          <p>평일 10:00 ~ 19:00</p>
+          <p class="footer-muted">휴무 토·일·공휴일</p>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-col-title">사업자정보</p>
+          <p>사업자등록번호 000-00-00000</p>
+          <p><a href="#">개인정보처리방침</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© <span id="year"></span> 임은정 Career Consulting. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
